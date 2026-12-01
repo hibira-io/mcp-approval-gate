@@ -1,5 +1,7 @@
 # Approval gate for database MCP servers
 
+[![hibira-io/mcp-approval-gate MCP server](https://glama.ai/mcp/servers/hibira-io/mcp-approval-gate/badges/score.svg)](https://glama.ai/mcp/servers/hibira-io/mcp-approval-gate)
+
 `@hibira-io/mcp-approval-gate` sits in front of the MCP server that connects
 your assistant to a database. Reads go straight through. Anything that changes
 data or schema waits until **another person approves it** on a hosted approval
